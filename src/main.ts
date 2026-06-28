@@ -22,7 +22,7 @@ app.innerHTML = `
         </svg>
         <h1>Git Flow Visualizer</h1>
       </div>
-      <p class="header-desc">An interactive component-driven sandbox demonstrating file lifecycles across Git environments.</p>
+      <p class="header-desc">ინტერაქტიული სავარჯიშო სივრცე, რომელიც ასახავს ფაილის სასიცოცხლო ციკლს Git-ის სხვადასხვა გარემოში.</p>
     </div>
   </header>
 
